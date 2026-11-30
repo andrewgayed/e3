@@ -1,3 +1,9 @@
+// @deno-types="./asset-url.d.ts"
+import hatUrl from "./assets/hat.svg?no-inline";
+
+// @deno-types="./asset-url.d.ts"
+import glassesUrl from "./assets/glasses.svg?no-inline";
+
 const portrait = document.querySelector<HTMLDivElement>("#portrait")!;
 const spin = document.querySelector<HTMLButtonElement>("#spin")!;
 
@@ -5,7 +11,7 @@ const spin = document.querySelector<HTMLButtonElement>("#spin")!;
 const face = document.createElementNS("http://www.w3.org/2000/svg", "svg");
 face.setAttribute("viewBox", "0 0 200 200");
 face.setAttribute("role", "img");
-face.setAttribute("aria-label", "A neutral face");
+face.setAttribute("aria-label", "A face wearing a hat and sunglasses");
 
 const head = document.createElementNS("http://www.w3.org/2000/svg", "ellipse");
 head.setAttribute("cx", "100");
@@ -58,6 +64,32 @@ mouth.setAttribute("stroke", "#302c29");
 mouth.setAttribute("stroke-width", "4");
 mouth.setAttribute("stroke-linecap", "round");
 face.append(mouth);
+
+// hat.svg: Created in VS Code with AI assistance for this project.
+const hat = document.createElementNS(
+  "http://www.w3.org/2000/svg",
+  "image",
+);
+
+hat.setAttribute("href", hatUrl);
+hat.setAttribute("x", "40");
+hat.setAttribute("y", "0");
+hat.setAttribute("width", "120");
+hat.setAttribute("height", "60");
+face.append(hat);
+
+// glasses.svg: Created in VS Code with AI assistance for this project.
+const glasses = document.createElementNS(
+  "http://www.w3.org/2000/svg",
+  "image",
+);
+
+glasses.setAttribute("href", glassesUrl);
+glasses.setAttribute("x", "40");
+glasses.setAttribute("y", "65");
+glasses.setAttribute("width", "120");
+glasses.setAttribute("height", "40");
+face.append(glasses);
 
 portrait.append(face);
 
