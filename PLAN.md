@@ -23,3 +23,14 @@ a curved smile to make it look friendly.
 I will choose the portrait that looks the clearest
 at a small size and gives the character the most
 personality without adding too much detail.
+
+## Exploration Status
+
+- A: Explored on branch A. Added 120 colorful dots
+  around the face in two rings.
+- B: Explored on branch B. Added a hat and sunglasses
+  using two separate SVG images.
+- C: Explored on branch C. Added a blue and purple
+  gradient and a curved smile.
+
+All three alternatives were completed separately.
