@@ -34,3 +34,15 @@ personality without adding too much detail.
   gradient and a curved smile.
 
 All three alternatives were completed separately.
+
+## Final Decision
+
+I chose branch C because the gradient and curved smile
+make the character look friendly while keeping the
+design simple and clear.
+
+A was colorful but had too much detail, and B was fun
+but looked a little busy. C matched my selection
+criteria the best.
+
+Alternatives A and B remain on their original branches.
